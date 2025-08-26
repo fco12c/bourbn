@@ -1,0 +1,102 @@
+body {
+  background-color: #000;
+  color: #fff;
+}
+.custom-navbar {
+  background-color: rgba(0, 0, 0, 0.7) !important;
+  backdrop-filter: blur(5px);
+}
+.navbar .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+}
+.navbar .nav-link:hover {
+  color: #00ffaa !important;
+}
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  border-radius: 10px;
+}
+.carousel-caption h1, .carousel-caption p {
+  color: #fff;
+}
+
+.servicio {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.servicio img {
+  width: 45%;
+  border-radius: 15px;
+}
+
+.servicio .texto {
+  width: 45%;
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: white;
+  font-size: 28px;
+  padding: 15px;
+  border-radius: 50%;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+.whatsapp-float:hover {
+  background-color: #1ebc59;
+}
+
+/* Loader */
+#loader-wrapper {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#loader {
+  border: 8px solid #f3f3f3;
+  border-top: 8px solid #00ffaa;
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  animation: spin 5.2s linear infinite;
+}
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.wave-section {
+  background-color: #111111;
+  position: relative;
+}
+.wave-top {
+  position: relative;
+  top: 0;
+  width: 100%;
+}
+
+.calendar{
+  background-color: #111;
+  padding: 40px 20px 20px;
+  text-align: center;
+}
+.calendar h2{
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+}
+.calendar p{
+  color: #ccc;
+  margin-bottom: 30px;
+}
